@@ -1,4 +1,4 @@
 - [회의록]<br/>
   - [2021년 5월 21일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-21%EC%9D%BC)
-  - 
+  - [2021년 5월 23일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-23%EC%9D%BC)
   -
