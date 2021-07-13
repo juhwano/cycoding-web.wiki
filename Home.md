@@ -1,13 +1,1 @@
-- [회의록]<br/>
-  - [2021년 5월 21일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-21%EC%9D%BC)
-  - [2021년 5월 23일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-23%EC%9D%BC)
-  - [2021년 5월 24일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-24%EC%9D%BC)
-  - [2021년 5월 25일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-25%EC%9D%BC)
-  - [2021년 5월 26일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-26%EC%9D%BC)
-  - [2021년 5월 27일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-27%EC%9D%BC)
-  - [2021년 5월 28일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-28%EC%9D%BC)
-  - [2021년 5월 31일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-5%EC%9B%94-31%EC%9D%BC)
-  - [2021년 6월 01일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-6%EC%9B%94-01%EC%9D%BC)
-  - [2021년 6월 03일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-6%EC%9B%94-03%EC%9D%BC)
-  - [2021년 6월 09일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-6%EC%9B%94-09%EC%9D%BC)
-  - [2021년 6월 13일](https://github.com/juhwano/cycoding-web/wiki/2021%EB%85%84-6%EC%9B%94-13%EC%9D%BC)
+Welcome to the cycoding wiki!
